@@ -37,6 +37,7 @@ provider "azapi" {
 
 provider "azurerm" {
   resource_provider_registrations = "none"
+  skip_provider_registration = true
   features {
     resource_group {
       prevent_deletion_if_contains_resources = false
@@ -46,6 +47,7 @@ provider "azurerm" {
 
 provider "azurerm" {
   resource_provider_registrations = "none"
+  skip_provider_registration = true
   alias                           = "management"
   subscription_id                 = var.subscription_ids["management"]
   features {
@@ -57,6 +59,7 @@ provider "azurerm" {
 
 provider "azurerm" {
   resource_provider_registrations = "none"
+  skip_provider_registration = true
   alias                           = "connectivity"
   subscription_id                 = var.subscription_ids["connectivity"]
   features {
